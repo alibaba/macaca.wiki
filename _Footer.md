@@ -1,1 +1,1 @@
-&copyright; macaca 2016
+© macaca 2016
