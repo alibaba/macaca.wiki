@@ -1,4 +1,4 @@
-[link to site](http://macacajs.github.io/macaca/guide.html#/changelog)
+[link to site](//macacajs.github.io/macaca/guide.html)
 
 ## 2016.03.28
 
