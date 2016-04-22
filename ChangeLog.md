@@ -1,5 +1,10 @@
 [link to site](//macacajs.github.io/macaca/guide.html)
 
+## 2016.04.22
+
+- Added `macaca-chrome` & `macaca electron`
+- Released `macaca-wd` and webdriver documents
+
 ## 2016.03.28
 
 - Added support for `Xcode 7.3`
