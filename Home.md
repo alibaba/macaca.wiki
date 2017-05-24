@@ -1,3 +1,3 @@
 Welcome to the macaca wiki!
 
-[Site](https://macacajs.github.io/macaca)
+[Site](https://macacajs.com)
